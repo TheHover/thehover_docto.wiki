@@ -71,24 +71,24 @@ _**"The Hover's"** SDK provides a native way for a language to consume an API an
 ### _Technical Overview_
 ***
 
-### ["The Hover" Architecture](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture)
-   * [Cluster (nodes)](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#cluster-nodes)
-   * [Vnodes] (https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#vnodes-trace--segmentation)
-   * [Plugins or addons](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#plugins-or-addons)
-   * [Auth](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#auth)
-   * [NoSQL engine](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#nosql-engine)
-   * [Web Server](https://github.com/TheHover/thehover/wiki/2.-%22The-Hover%22-Architecture#web-server)
+### ["The Hover" Architecture](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture)
+   * [Cluster (nodes)](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#cluster-nodes)
+   * [Vnodes] (https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#vnodes-trace--segmentation)
+   * [Plugins or addons](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#plugins-or-addons)
+   * [Auth](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#auth)
+   * [NoSQL engine](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#nosql-engine)
+   * [Web Server](https://github.com/TheHover/thehover_docto/wiki/2.-%22The-Hover%22-Architecture#web-server)
 
-### [The Product](https://github.com/TheHover/thehover/wiki/3.-%22The-Hover%22-Product)
-   * [API](https://github.com/TheHover/thehover/wiki/3.-%22The-Hover%22-Product#api)
-   * [SDK](https://github.com/TheHover/thehover/wiki/3.-%22The-Hover%22-Product#sdk)
+### [The Product](https://github.com/TheHover/thehover_docto/wiki/3.-%22The-Hover%22-Product)
+   * [API](https://github.com/TheHover/thehover_docto/wiki/3.-%22The-Hover%22-Product#api)
+   * [SDK](https://github.com/TheHover/thehover_docto/wiki/3.-%22The-Hover%22-Product#sdk)
 
-### [The Project](https://github.com/TheHover/thehover/wiki/6.-%22The-Hover%22-Project)
-   * [Building](https://github.com/TheHover/thehover/wiki/6.-%22The-Hover%22-Project#building)
-   * [Installing](https://github.com/TheHover/thehover/wiki/6.-%22The-Hover%22-Project#installing)
-   * [Configuring](https://github.com/TheHover/thehover/wiki/6.-%22The-Hover%22-Project#configuring)
-   * [Managing](https://github.com/TheHover/thehover/wiki/6.-%22The-Hover%22-Project#managing)
+### [The Project](https://github.com/TheHover/thehover_docto/wiki/6.-%22The-Hover%22-Project)
+   * [Building](https://github.com/TheHover/thehover_docto/wiki/6.-%22The-Hover%22-Project#building)
+   * [Installing](https://github.com/TheHover/thehover_docto/wiki/6.-%22The-Hover%22-Project#installing)
+   * [Configuring](https://github.com/TheHover/thehover_docto/wiki/6.-%22The-Hover%22-Project#configuring)
+   * [Managing](https://github.com/TheHover/thehover_docto/wiki/6.-%22The-Hover%22-Project#managing)
 
-### [TheHover Public Cloud Solution ](https://github.com/TheHover/thehover/wiki/4.-%22The-Hover%22-Public-Cloud-Solution)
+### [TheHover Public Cloud Solution ](https://github.com/TheHover/thehover_docto/wiki/4.-%22The-Hover%22-Public-Cloud-Solution)
 
-### [TheHover Private Cloud Solution](https://github.com/TheHover/thehover/wiki/5.-%22The-Hover%22-Private-Cloud-Solution)
+### [TheHover Private Cloud Solution](https://github.com/TheHover/thehover_docto/wiki/5.-%22The-Hover%22-Private-Cloud-Solution)
