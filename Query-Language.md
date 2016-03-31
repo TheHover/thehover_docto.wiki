@@ -53,7 +53,7 @@ minor than 50:
 
 	...&thql=WHERE years:i<50 AND years:i>30
 
-NOTE: Ranges must be set with mayor and minor, for that purpose use wildcard * if one of limits are not provided, example, search years only mayor to 50:
+> **NOTE**: Ranges must be set with mayor and minor, for that purpose use wildcard * if one of limits are not provided, example, search years only mayor to 50:
 
 	...&thql=WHERE years:i<* AND years:i>50
 
@@ -65,7 +65,7 @@ In every object stored in the database there is an attribute indexed by default:
 
 If you noticed the date is passed in days, so in the example de number 736028 is for 2015-March-06 and the number 736449 is for 2016-April-30, then the query will retrieve all objects created between 2015-March-06 and 2016-April-30.
 
-NOTE: To convert date to gregorian days you can start the epoch time in year 0 month January and day 1.
+> **NOTE**: To convert date to gregorian days you can start the epoch time in year 0 month January and day 1.
           
 Grouping
 --------
@@ -81,7 +81,7 @@ Included fields is a feature of THQL to retrieve specific fields of a object in 
 
 	...&thql=WHERE name:s=Allison INCLUDE years
 
-NOTE: For more include fiels, just separate with ',' delimiter
+> **NOTE**: For more include fiels, just separate with ',' delimiter
 
 Parent Fields
 -------------
@@ -89,9 +89,9 @@ When you create your object, any of your custom fields could have an id of anoth
 
 	...&thql=WHERE name:s=Allison INCLUDE years PARENT_FIELDS company_id
 
-NOTE:    For more parent fields, just separate with ',' delimiter
+> **NOTE**:    For more parent fields, just separate with ',' delimiter
 
-CAUTION: THQL just retrieve parent fields from the actual object, just for one level
+> **CAUTION**: THQL just retrieve parent fields from the actual object, just for one level
 	
 Then on each object you can extract the tag 'company_id_obj' that is the object representing the company,
 similar to make a GET request. To extract the PARENT_FIELDS result from each object just concat to your field the prefix 'obj', so in the example we set PARENT_FIELDS with company_id, then extract company_id_obj
@@ -102,7 +102,7 @@ With THQL you can sort your query results in ascendent or descendent form. To us
 
         ...&thql=WHERE name:s=Jac* SORT_BY_ASC name_s
 
-NOTE: You must set a valid field to sort by, the field must follow by the type of it, for example if your field is string, then: name_s, if it's integer: name_i or if it's boolean: name_b.
+> **NOTE**: You must set a valid field to sort by, the field must follow by the type of it, for example if your field is string, then: name_s, if it's integer: name_i or if it's boolean: name_b.
 
 Restrictions
 ------------
