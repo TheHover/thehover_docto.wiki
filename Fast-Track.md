@@ -2,16 +2,6 @@
 
 This document shows a live example of the API usage. 
 
-### Requirement
-***
-
-* **"The Hover"** instance running the API in port 8081
-
-* Using backup backup_hover_v3_27_Jun_2014.backup
-
-* Using configuration: api_test_v1.hconfig
-
-
 1. **Profiles**   
   1. **[Creating a profile](https://github.com/TheHover/thehover_docto/wiki/8.-%22The-Hover%22-Fast-Track#creating-a-profile)**
   2.   **[Fetching a profile](https://github.com/TheHover/thehover_docto/wiki/8.-%22The-Hover%22-Fast-Track#fetching-a-profile)**
