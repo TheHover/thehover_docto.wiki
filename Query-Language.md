@@ -112,7 +112,7 @@ Example: imagine a system that a user can publish posts (in a blog), then each p
 
         ...&thql=WHERE nickname=almoss AS user LINK entity=post AND owner=user.id INCLUDE favs,text
 
-Explaining the query: THQL evaluates the first query that is: nickname=almoss, then retrieve objects from database where the condition is true, so the result of this query is stored in a variable called `user`, and linked to another query searching the objects where entity equals to `post` and owner equals to id of the variable `user`.
+Explaining the query: THQL evaluates the first query that is: **`nickname=almoss`**, then retrieve objects from database where the condition is true, so the result of this query is stored in a variable called `user`, and linked to another query searching the objects where entity equals to `post` and owner equals to id of the variable `user`.
 
 The `id` in the alias is the id of the objects (when saving post, each of them have an owner attribute with the id of the user), but however you can use the attributes of the objects queried and assigned to the alias, for example, if our user has an attribute `age`, then we can use `user.age` to insert the value of the attribute using the alias.
 
