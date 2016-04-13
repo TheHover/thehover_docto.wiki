@@ -104,6 +104,20 @@ With THQL you can sort your query results in ascendent or descendent form. To us
 
 > **NOTE**: You must set a valid field to sort by, the field must follow by the type of it, for example if your field is string, then: name_s, if it's integer: name_i or if it's boolean: name_b.
 
+AS '_' LINK
+-----------
+The new version of THQL now support the `LINK` operation and it's very simple to use, since it works like a `JOIN` in SQL systems. The `LINK` operation can be used when you want query your objects with a relationship between them in only one query (in one sentence), so for example, this allows you query data from different objects and link them to generate only one output.
+
+Example: imagine a system that a user can publish posts (in a blog), then each post is a single object in the database and the users publishing are other objects in the same system, then, how we can query the posts from the user with the nickname equals to `almoss`?, simple, use `LINK`:
+
+        ...&thql=WHERE nickname=almoss AS user LINK entity=post AND owner=user.id INCLUDE favs,text
+
+Explaining the query: THQL evaluates the first query that is: nickname=almoss, then retrieve objects from database where the condition is true, so the result of this query is stored in a variable called `user`, and linked to another query searching the objects where entity equals to `post` and owner equals to id of the variable `user`.
+
+The `id` in the alias is the id of the objects (when saving post, each of them have an owner attribute with the id of the user), but however you can use the attributes of the objects queried and assigned to the alias, for example, if our user has an attribute `age`, then we can use `user.age` to insert the value of the attribute using the alias.
+
+> **NOTE**: The alias always have an attribute id that is the id of the object in the system.
+   
 Restrictions
 ------------
 * A query always must start with reserved word `WHERE`
