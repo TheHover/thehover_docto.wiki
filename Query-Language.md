@@ -57,7 +57,7 @@ minor than 50:
 
 	...&thql=WHERE years:i<* AND years:i>50
 
-The timestamp
+Time Series
 -------------
 In every object stored in the database there is an attribute indexed by default: `timestamp`. The timestamp is useful when you want retrieve objects in a range of time so for example you can query data from the first of this month until today. In order to execute the query in a successful state the date must be converted to days in gregorian format:
 
