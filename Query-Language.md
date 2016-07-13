@@ -117,6 +117,15 @@ Explaining the query: THQL evaluates the first query that is: **`nickname=almoss
 The `id` in the alias is the id of the objects (when saving post, each of them have an owner attribute with the id of the user), but however you can use the attributes of the objects queried and assigned to the alias, for example, if our user has an attribute `age`, then we can use `user.age` to insert the value of the attribute using the alias.
 
 > **NOTE**: The alias always have an attribute id that is the id of the object in the system.
+
+Regular Expressions
+-------------------
+As in `solr v4` the `THQL` supports regular expressions in queries, only in string fields, for example:
+
+        ...&thql=WHERE name:s=/.*[Mm]egan.*/
+
+The above query will search over objects where the string `Megan` or `megan` is present somewhere in the field.
+If you need more info about how to use and examples how to use regular expression consult [this tutorial](http://www.openjems.com/solr-regex-tutorial/).  
    
 Restrictions
 ------------
