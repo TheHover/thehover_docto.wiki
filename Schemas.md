@@ -6,6 +6,18 @@ Schemas are defined with an XML with a specific structure that the core can pars
 
 When the Schema is uploaded it also translates the entity or object to a RESTful API, so the entity or object can be created, updated or fetched with a specific endpoint defined also in the schema, this is useful because a client can connect and implement this methods instead using the `'RAW'` API exposed by The Hover and have a plus: all data is passed for a serie of validations, so the consistency of each field or attribute is guaranteed by the core instead of implement outside of the box.
 
+Schema definition
+=================
+The schema must contain the certificates info of your account, so when using the dynamic endpoint you dont need pass this tedious info.
+
+The certificates must include:
+
+- [x] **`name`**: the canonical name of entity or object.
+- [x] **`version`**: the version of schema.
+- [x] **`user_id`**: the user_id provided along with the certificates.
+- [x] **`branch_id`**: the branch_id provided along with the certificates.
+- [x] **`profile_id`**: the profile_id provided along with the certificates.
+
 Attributes
 ==========
 Attributes or fields are the minimal unit of an entity or object, and in a schema you can define its behaviour before reach the durability into the backend database.
@@ -20,3 +32,65 @@ Each attribute can contain:
 - [x] **`validation`**: optional, a valid regex to run against the attribute value before write or update in backend database.
 - [x] **`default`**: optional, if the attribute has a default value when not provided.
 
+Dynamic Endpoint (RESTful API)
+==============================
+Dynamic Endpoint define how the entity or object can be stored, updated or fetched using the rules declared in the attributes section.
+
+The endpoint must contain:
+
+- [x] **`uri`**: the uri to write, update or fetch the entity or object.
+- [x] **`methods`**: the methods that can enable the uri, the options are: ```POST, PUT, GET```.
+- [x] **`auth`**: the auth method to the uri, the supported for now are: `oauth2` or `none`.
+
+How to use
+==========
+First to all, you must define a XML containing: definition, attributes and dynamic endpoint, in this example we are using a schema that defines an entity called `post`:
+
+```xml
+<schema name="post" version="1.5" user_id="YOUR-USER-ID" branch_id="YOUR-BRANCH-ID" profile_id="YOUR-PROFILE-ID">
+        <attributes>
+                <attribute datatype="string" name="_title" required="true" length="30" indexed="true" />
+                <attribute datatype="string" name="_body" required="true" length="140" indexed="true" />
+                <attribute default="0" datatype="integer" name="_likes" required="true" length="3" indexed="true" />
+                <attribute datatype="string" name="_date" required="false" length="10" indexed="true" validation="20[1-3][0-9]-[0-1][0-2]-[0-3][0-9]" />
+        </attributes>
+        <endpoint>
+                <uri>/post</uri>
+                <methods>POST,PUT,GET</methods>
+                <auth>none</auth>
+        </endpoint>
+</schema>
+```
+
+In the above schema we are defining four attributes for the `post` and each attribute has a specific behaviour, also an endpoint is defined in order to access to the write, update or fetch operations.
+
+The next step is upload the schema, so The Hover can parse and create the dynamic endpoint:
+
+```
+curl -i -XPUT -H "Ckey: YOUR-CKEY" -d @schema_post.xml "http://127.0.0.1:8099/v1/schema"
+```
+
+If all goes ok the above request must respond with a 200 OK and then the dynamic endpoint is ready!!.
+
+###Operations
+
+##### Storing
+To store an entity/object into the system using your custom defined schema (with the custom endpoint):
+
+```
+curl -i -XPOST -H "Ckey: YOUR-CKEY" -d '{"_title": "Schemas", "_body": "Hello, I am using schemas", "_likes": 1, "_date": "2016-01-01"}' "http://127.0.0.1:8099/v1/post"
+```
+
+##### Updating
+To update an entity/object into the system using your custom defined schema (with the custom endpoint):
+
+```
+curl -i -XPUT -H "Ckey: YOUR-CKEY" -d '{"_title": "My Schemas", "id": "POST-ID"}' "http://127.0.0.1:8099/v1/post"
+```
+
+##### Fetching
+To fetch info of an entity/object from the system using your custom defined schema (with the custom endpoint):
+
+```
+curl -i -XGET -H "Ckey: YOUR-CKEY" "http://127.0.0.1:8099/v1/post?id=POST-ID"
+```
