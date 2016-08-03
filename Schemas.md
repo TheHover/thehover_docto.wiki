@@ -28,7 +28,7 @@ Each attribute can contain:
 - [x] **`required`**: if attribute is required or not when creating the entity.
 - [x] **`datatype`**: the datatype of your attribute, the options are: ```boolean, integer or string```.
 - [x] **`indexed`**: if attribute is searchable using `THQL`.
-- [x] **`length`***: the length of your attribute, must be expressed as an integer value even for integer datatype.
+- [x] **`length`**: the length of your attribute, must be expressed as an integer value even for integer datatype.
 - [x] **`validation`**: optional, a valid regex to run against the attribute value before write or update in backend database.
 - [x] **`default`**: optional, if the attribute has a default value when not provided.
 
