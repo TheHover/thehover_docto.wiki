@@ -99,4 +99,4 @@ curl -i -XGET -H "Ckey: YOUR-CKEY" "http://127.0.0.1:8099/v1/post?id=POST-ID"
 
 Future Implementations
 ======================
-Fo future works more auth methods can be added to the dynamic endpoints.
+For future works more auth methods can be added to the dynamic endpoints.
