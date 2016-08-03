@@ -47,18 +47,18 @@ How to use
 First to all, you must define a XML containing: definition, attributes and dynamic endpoint, in this example we are using a schema that defines an entity called `post`:
 
 ```xml
-<schema name="post" version="1.5" user_id="YOUR-USER-ID" branch_id="YOUR-BRANCH-ID" profile_id="YOUR-PROFILE-ID">
-        <attributes>
-                <attribute datatype="string" name="_title" required="true" length="30" indexed="true" />
-                <attribute datatype="string" name="_body" required="true" length="140" indexed="true" />
-                <attribute default="0" datatype="integer" name="_likes" required="true" length="3" indexed="true" />
-                <attribute datatype="string" name="_date" required="false" length="10" indexed="true" validation="20[1-3][0-9]-[0-1][0-2]-[0-3][0-9]" />
-        </attributes>
-        <endpoint>
-                <uri>/post</uri>
-                <methods>POST,PUT,GET</methods>
-                <auth>none</auth>
-        </endpoint>
+<schema name="post" version="1.5" user_id="YOUR-USER-ID" branch_id="YOUR-BRANCH-ID" profile_id="YOUR-PROFILE-ID"
+  <attributes>
+    <attribute datatype="string" name="_title" required="true" length="30" indexed="true" />
+    <attribute datatype="string" name="_body" required="true" length="140" indexed="true" />
+    <attribute default="0" datatype="integer" name="_likes" required="true" length="3" indexed="true" />
+    <attribute datatype="string" name="_date" required="false" length="10" indexed="true" validation="20[1-3][0-9]-[0-1][0-2]-[0-3][0-9]" />
+  </attributes>
+  <endpoint>
+    <uri>/post</uri>
+    <methods>POST,PUT,GET</methods>
+    <auth>none</auth>
+  </endpoint>
 </schema>
 ```
 
