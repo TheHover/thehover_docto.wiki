@@ -75,6 +75,7 @@ If all goes ok the above request must respond with a 200 OK and then the dynamic
 ###Operations
 
 ##### Storing
+Storing method run all validations for each attribute, ensuring that data passed all validations before be written into backend database.
 To store an entity/object into the system using your custom defined schema (with the custom endpoint):
 
 ```
@@ -82,6 +83,7 @@ curl -i -XPOST -H "Ckey: YOUR-CKEY" -d '{"_title": "Schemas", "_body": "Hello, I
 ```
 
 ##### Updating
+Updating method run almost all validations, except for required attributes since in a update the required attributes can be updated or not (not always).
 To update an entity/object into the system using your custom defined schema (with the custom endpoint):
 
 ```
@@ -94,3 +96,7 @@ To fetch info of an entity/object from the system using your custom defined sche
 ```
 curl -i -XGET -H "Ckey: YOUR-CKEY" "http://127.0.0.1:8099/v1/post?id=POST-ID"
 ```
+
+Future Implementations
+======================
+Fo future works more auth methods can be added to the dynamic endpoints.
