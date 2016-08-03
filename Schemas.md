@@ -47,7 +47,7 @@ How to use
 First to all, you must define a XML containing: definition, attributes and dynamic endpoint, in this example we are using a schema that defines an entity called `post`:
 
 ```xml
-<schema name="post" version="1.5" user_id="YOUR-USER-ID" branch_id="YOUR-BRANCH-ID" profile_id="YOUR-PROFILE-ID"
+<schema name="post" version="1.5" user_id="YOUR-USER-ID" branch_id="YOUR-BRANCH-ID" profile_id="YOUR-PROFILE-ID">
   <attributes>
     <attribute datatype="string" name="_title" required="true" length="30" indexed="true" />
     <attribute datatype="string" name="_body" required="true" length="140" indexed="true" />
