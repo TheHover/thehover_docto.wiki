@@ -16,4 +16,6 @@
 
 [Geospatial](https://github.com/TheHover/thehover_docto/wiki/GeoSpatial)
 
+[Schemas](https://github.com/TheHover/thehover_docto/wiki/Schemas)
+
 [Fast Track](https://github.com/TheHover/thehover_docto/wiki/Fast-Track)
