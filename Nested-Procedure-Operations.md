@@ -47,7 +47,7 @@ Now we must design the next step, and in this case the next step use the result 
 }
 ```
 
-if you noticed, the final element of the request is a `_parent_name`, with this in the `to` (inject) we are indicating to the N.O.P that inject the value returned by the first step in this field.
+if you noticed, the final element of the request is a `_parent_name`, with this in the `to` (inject) we are indicating to the N.P.O that inject the value returned by the first step in this field.
 
 Now putting all together:
 
