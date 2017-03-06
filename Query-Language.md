@@ -125,11 +125,37 @@ As in `solr v4` the `THQL` supports regular expressions in queries, only in stri
         ...&thql=WHERE name:s=/.*[Mm]egan.*/
 
 The above query will search over objects where the string `Megan` or `megan` is present somewhere in the field.
-If you need more info about how to use and examples how to use regular expression consult [this tutorial](http://www.openjems.com/solr-regex-tutorial/).  
-   
+If you need more info about how to use and examples how to use regular expression consult [this tutorial](http://www.openjems.com/solr-regex-tutorial/).
+
+THQL BIFs (built-in functions) 
+------------------------------
+THQL also supports a feature called `BIFs` that is a built-in functions in the backend system, the built-in functions need a function declared over a field followed by a query and returns a single response instead many records as the common searches. The next are the `BIFs` supported for now:
+
+ BIF | Description 
+-----|---------
+| MAX | Returns the max value of a rows
+| MIN | Returns the min value of a rows
+| AVG | Returns the average of a rows (for a field)
+| SUM | Returns the sum of a rows (for a field)
+
+For example, let's say we want to know the total likes of all user's posts, then to perform that we must use the `SUM` BIF:
+
+        ...&thql=SUM likes:i WHERE entity=post AND nickname:s=Allison
+
+The above query could return the sum of all likes: ```json {"sum": 5004}```
+
+Another good example could be if we want to know the age of the older employee and the average of all ages of all employees:
+
+        ...&thql=MAX years:i WHERE name:s=* AND type:s=employee
+      
+        ...&thql=AVG years:i WHERE name:s=* AND type:s=employee
+
+The result of each BIF is a single json with one attribute, containing the name of the BIF as key and the value will be the numeric result. Each BIF must be sent with a single field and the field must contains the prefix for datataype.
+
 Restrictions
 ------------
-* A query always must start with reserved word `WHERE`
+* A query could start with reserved words for a `BIF`: `MAX`, `MIN`, `AVG`, `SUM`
+* A query could start with reserved word `WHERE`
 * In a query, if not provide sort field, default is set to `name`
 * All fields must contains datatype, if not provided then `s` is used.
 * Conditions must be separated by spaces
