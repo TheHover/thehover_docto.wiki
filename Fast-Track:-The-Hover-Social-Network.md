@@ -110,7 +110,7 @@ Now our app needs to show the posts of each user, let's say, a user login in our
 
 The THQL sentences returns the occurrences of each match for the query, then to know the posts of the user:
 
-        ```WHERE owner_id:s=PASTE-HERE-THE-USER-ID AND class:s=post INCLUDE body,likes```
+        WHERE owner_id:s=PASTE-HERE-THE-USER-ID AND class:s=post INCLUDE body,likes
 
 Let's send the query over a single call:
 
