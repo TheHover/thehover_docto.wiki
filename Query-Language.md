@@ -19,6 +19,8 @@ The supported datatypes are:
 | i     | integer 
 | s     | string
 | b     | boolean
+| f     | float
+| dt    | date
 
 Let's do it!
 
@@ -52,6 +54,8 @@ You can use ranges on fields that are numeric fields, for example, search the ob
 minor than 50:
 
 	...&thql=WHERE years:i<50 AND years:i>30
+
+Ranges apply for datatypes: ```float, integer and date```
 
 > **NOTE**: Ranges must be set with mayor and minor, for that purpose use wildcard * if one of limits are not provided, example, search years only mayor to 50:
 
