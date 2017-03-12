@@ -22,6 +22,8 @@ The supported datatypes are:
 | f     | float
 | dt    | date
 
+> NOTE: *date* type must be in format **ISO 8601**
+
 Let's do it!
 
 
