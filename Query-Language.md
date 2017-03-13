@@ -65,13 +65,11 @@ Ranges apply for datatypes: ```float, integer and date```
 
 Time Series
 -------------
-In every object stored in the database there is an attribute indexed by default: `timestamp`. The timestamp is useful when you want retrieve objects in a range of time so for example you can query data from the first of this month until today. In order to execute the query in a successful state the date must be converted to days in gregorian format:
+In every object stored in the database there are two attributes indexed by default: `inserted_at` and `updated_at`. The timestamp is useful when you want retrieve objects in a range of time so for example you can query data from the first of this month until today (updated or inserted). In order to execute the query in a successful state the date must be converted to days in gregorian format:
 
-	...&thql=WHERE timestamp>736027 AND timestamp<736449...	
+	...&thql=WHERE inserted_at:dt>2017-03-09T00:00:00Z AND inserted_at:dt<2017-03-13T00:00:00Z...	
 
-If you noticed the date is passed in days, so in the example de number 736028 is for 2015-March-06 and the number 736449 is for 2016-April-30, then the query will retrieve all objects created between 2015-March-06 and 2016-April-30.
-
-> **NOTE**: To convert date to gregorian days you can start the epoch time in year 0 month January and day 1.
+If you noticed the date is passed in **ISO 8601** format, so in the example the query will retrieve all objects created between 2017-March-09 and 2017-March-13.
           
 Grouping
 --------
