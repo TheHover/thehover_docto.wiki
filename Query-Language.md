@@ -170,8 +170,4 @@ Restrictions
 * For many fields on `INCLUDE` or `PARENT_FIELDS` use comma as delimiter
 * For `SORT_BY_DESC` and `SORT_BY_ASC` field must have a prefix of data type
 * For `AS _ LINK` the sentence must start with `AS`, after a var and finish with a `LINK`, then other query
-* Allowed operators are: `=`, `>`, `<`, `<=`, `>=`
-
-Later versions
---------------
-In later versions we can implement date in the indexed objects.         
+* Allowed operators are: `=`, `>`, `<`, `<=`, `>=`      
