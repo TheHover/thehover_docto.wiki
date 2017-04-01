@@ -65,7 +65,7 @@ Ranges apply for datatypes: ```float, integer and date```
 
 Time Series
 -------------
-In every object stored in the database there are two attributes indexed by default: `inserted_at` and `updated_at`. The timestamp is useful when you want retrieve objects in a range of time so for example you can query data from the first of this month until today (updated or inserted). In order to execute the query in a successful state the date must be converted to days in gregorian format:
+In every object stored in the database there are two attributes indexed by default: `inserted_at` and `updated_at`. The timestamp is useful when you want retrieve objects in a range of time so for example you can query data from the first of this month until today (updated or inserted). In order to execute the query in a successful state the date must be converted to _ISO 8601_:
 
 	...&thql=WHERE inserted_at:dt>2017-03-09T00:00:00Z AND inserted_at:dt<2017-03-13T00:00:00Z...	
 
